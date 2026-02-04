@@ -1,0 +1,16 @@
+﻿# Secrets and local environment
+includes/config.php
+.env
+.env.*
+
+# Logs
+*.log
+
+# Dependencies
+vendor/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
